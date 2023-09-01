@@ -1,0 +1,2 @@
+
+React is an open-source JavaScript library for building user interfaces (UIs) and user interface components. It was developed and is maintained by Facebook and a community of individual developers and companies.
